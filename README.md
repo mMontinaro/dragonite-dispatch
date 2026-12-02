@@ -213,13 +213,13 @@ Evaluation results will be published after implementation and testing. No benchm
 ## Development Roadmap
 
 ### Phase 1 — Backend Foundation
-- [ ] Initialize FastAPI project.
-- [ ] Configure PostgreSQL and pgvector.
-- [ ] Set up Docker Compose.
-- [ ] Implement SQLAlchemy database integration.
-- [ ] Configure Alembic migrations.
-- [ ] Implement health-check endpoint.
-- [ ] Add initial automated tests.
+- [X] Initialize FastAPI project.
+- [X] Configure PostgreSQL and pgvector.
+- [X] Set up Docker Compose.
+- [X] Implement SQLAlchemy database integration.
+- [X] Configure Alembic migrations.
+- [X] Implement health-check endpoint.
+- [X] Add initial automated tests.
 
 ### Phase 2 — Document Ingestion
 - [ ] Implement document upload API.
