@@ -5,7 +5,8 @@ DragoniteDispatch is a full-stack AI application that enables users to upload do
 
 The project focuses on building a reliable, measurable, and scalable RAG system, covering document ingestion, retrieval optimization, LLM orchestration, evaluation, and production infrastructure.
 
-> **Project Status:** In development — Phase 1: Backend Foundation
+> **Project Status:** COMPLETE — Phase 1: Backend Foundation
+> **Project Status:** In development Phase 2: Document Ingestion
 
 ## Features
 
